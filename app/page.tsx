@@ -475,7 +475,7 @@ export default function VirkaPage() {
         <div className="flex border-b border-black/[0.06]" style={{ animation: "marqueeLeft 28s linear infinite" }}>
           {[...Array(3)].map((_, rep) => (
             <div key={rep} className="flex shrink-0">
-              {["پاسخ به سوالات", "ثبت سفارش", "رزرو میز", "دریافت اطلاعات مشتری", "اعلام قیمت", "پیشنهاد نحوه پرداخت", "قابلیت شخصی سازی", "پیگیری وضعیت سفارش, "هماهنگی پیک", "قابلیت یادگیری"].map((cap, i) => (
+              {["پاسخ به سوالات", "ثبت سفارش", "رزرو میز", "دریافت اطلاعات مشتری", "اعلام قیمت", "پیشنهاد نحوه پرداخت", "قابلیت شخصی سازی", "پیگیری وضعیت سفارش", "هماهنگی پیک", "قابلیت یادگیری"].map((cap, i) => (
                 <div key={`${rep}-${i}`} className="flex items-center gap-6 px-10 py-5 border-l border-black/[0.06] shrink-0">
                   <span className="w-1.5 h-1.5 rounded-full bg-black/20 shrink-0" />
                   <span className="text-sm text-black/45 whitespace-nowrap">{cap}</span>
