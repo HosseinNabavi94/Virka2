@@ -230,16 +230,16 @@ export default function VirkaPage() {
               <div className="w-10 h-10 rounded-xl border border-black/10 flex items-center justify-center mb-5">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
               </div>
-              <h3 className="text-lg font-light mb-2">گزارش لحظه‌ای تماس‌ها</h3>
-              <p className="text-sm text-black/45 leading-relaxed">هر تماس، سفارش و پرسش را در داشبورد زنده ببینید و بشنوید.</p>
+              <h3 className="text-lg font-light mb-2">کاهش خطای انسانی</h3>
+              <p className="text-sm text-black/45 leading-relaxed">ویرکا سفارش‌ها را با دقت ثبت می‌کند و احتمال اشتباه در دریافت سفارش را به حداقل می‌رساند.</p>
             </BentoCard>
 
             <BentoCard className="col-span-12 md:col-span-4 p-8 min-h-[200px]" delay={160}>
               <div className="w-10 h-10 rounded-xl border border-black/10 flex items-center justify-center mb-5">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
               </div>
-              <h3 className="text-lg font-light mb-2">حافظه‌ی گفتگو</h3>
-              <p className="text-sm text-black/45 leading-relaxed">زمینه‌ی هر مکالمه را نگه می‌دارد؛ مشتری لازم نیست چیزی را دوباره بگوید.</p>
+              <h3 className="text-lg font-light mb-2">گزارش لحظه‌ای تماس‌ها</h3>
+              <p className="text-sm text-black/45 leading-relaxed">هر سفارش و پرسش را با جزئیات، در داشبورد زنده ببینید.</p>
             </BentoCard>
 
             <BentoCard className="col-span-12 md:col-span-4 p-8 min-h-[200px]" delay={200}>
