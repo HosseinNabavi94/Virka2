@@ -148,7 +148,7 @@ export default function VirkaPage() {
               transition: "opacity 1s cubic-bezier(0.16,1,0.3,1) 0ms, filter 1s cubic-bezier(0.16,1,0.3,1) 0ms, transform 1s cubic-bezier(0.16,1,0.3,1) 0ms",
             }}
           >
-            به تماس‌ها پاسخ<br />می‌دهد، سفارش<br />می‌گیرد — حتی<br />وقتی خوابید.
+            بشنو،<br />بیندیش<br />و فراتر <br />برو.
           </h1>
 
           {/* 3 metrics — staggered after title */}
