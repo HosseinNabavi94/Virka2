@@ -148,7 +148,7 @@ export default function VirkaPage() {
               transition: "opacity 1s cubic-bezier(0.16,1,0.3,1) 0ms, filter 1s cubic-bezier(0.16,1,0.3,1) 0ms, transform 1s cubic-bezier(0.16,1,0.3,1) 0ms",
             }}
           >
-            به تماس‌ها پاسخ<br />می‌دهد، سفارش<br />می‌گیرد — حتی<br />وقتی خوابید.
+            بشنو،<br />بیندیش<br />و فراتر برو. <br />
           </h1>
 
           {/* 3 metrics — staggered after title */}
@@ -218,7 +218,9 @@ export default function VirkaPage() {
                 </div>
                 <h3 className="text-xl font-light mb-3">راه‌اندازی در چند دقیقه</h3>
                 <p className="text-sm text-black/45 leading-relaxed max-w-sm">
-                  بدون نیاز به دانش فنی. شماره‌ی خط رستوران را وصل کنید و ویرکا بی‌درنگ شروع به پاسخگویی می‌کند — به‌جای صف انتظار و تماس‌های ازدست‌رفته.
+                 در کمترین زمان، بدون پیچیدگی و نیاز به دانش فنی
+فقط چند دقیقه تا شروع سفارش‌گیری هوشمند با هوش مصنوعی فاصله دارید.
+
                 </p>
               </div>
             </BentoCard>
@@ -228,16 +230,16 @@ export default function VirkaPage() {
               <div className="w-10 h-10 rounded-xl border border-black/10 flex items-center justify-center mb-5">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
               </div>
-              <h3 className="text-lg font-light mb-2">گزارش لحظه‌ای تماس‌ها</h3>
-              <p className="text-sm text-black/45 leading-relaxed">هر تماس، سفارش و پرسش را در داشبورد زنده ببینید و بشنوید.</p>
+              <h3 className="text-lg font-light mb-2">کاهش خطای انسانی</h3>
+              <p className="text-sm text-black/45 leading-relaxed">ویرکا سفارش‌ها را با دقت ثبت می‌کند و احتمال اشتباه در دریافت سفارش را به حداقل می‌رساند.</p>
             </BentoCard>
 
             <BentoCard className="col-span-12 md:col-span-4 p-8 min-h-[200px]" delay={160}>
               <div className="w-10 h-10 rounded-xl border border-black/10 flex items-center justify-center mb-5">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
               </div>
-              <h3 className="text-lg font-light mb-2">حافظه‌ی گفتگو</h3>
-              <p className="text-sm text-black/45 leading-relaxed">زمینه‌ی هر مکالمه را نگه می‌دارد؛ مشتری لازم نیست چیزی را دوباره بگوید.</p>
+              <h3 className="text-lg font-light mb-2">گزارش لحظه‌ای تماس‌ها</h3>
+              <p className="text-sm text-black/45 leading-relaxed">هر سفارش و پرسش را با جزئیات، در داشبورد زنده ببینید.</p>
             </BentoCard>
 
             <BentoCard className="col-span-12 md:col-span-4 p-8 min-h-[200px]" delay={200}>
@@ -284,10 +286,10 @@ export default function VirkaPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-3" onMouseMove={handleMouse}>
             {[
-              { n: "۰۱", title: "اتصال خط",       desc: "شماره تلفن رستوران یا یک خط جدید را به ویرکا وصل کنید.", delay: 0,   img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/define-5aafAmGBrxZpOqJ3XLHY3n3qzC2I5K.png" },
-              { n: "۰۲", title: "تنظیم منو",       desc: "منو، قیمت‌ها، ساعت کاری و لحن گفتگو را مشخص کنید.", delay: 80,  img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/compose-5RT5VR4f1Y3GoFmovqTKLTG4UXp3g2.png" },
-              { n: "۰۳", title: "آزمایش",          desc: "یک تماس آزمایشی بگیرید و پاسخ‌ها را پیش از راه‌اندازی بشنوید.", delay: 140, img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/test-zm8guZwxJHtwWsJ7XO4B0CF7GzlNK8.png" },
-              { n: "۰۴", title: "شروع پاسخگویی",   desc: "ویرکا فعال می‌شود و از همان لحظه به تماس‌ها پاسخ می‌دهد.", delay: 200, img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/deploy-an8fgHSLzniojkcmRyGGIFQUJF9T5J.png" },
+              { n: "۰۱", title: "انتخاب پلن",       desc: "پلن مورد نیاز مجموعه‌ی خود را انتخاب و درخواستتان را ثبت کنید.", delay: 0,   img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/define-5aafAmGBrxZpOqJ3XLHY3n3qzC2I5K.png" },
+              { n: "۰۲", title: "تنظیم منو",       desc: "منو، قیمت‌ها، توضیحات و لحن گفتگو را مشخص کنید.", delay: 80,  img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/compose-5RT5VR4f1Y3GoFmovqTKLTG4UXp3g2.png" },
+              { n: "۰۳", title: "آزمایش",          desc: "یک سفارش آزمایشی بگیرید و پاسخ‌ها را پیش از راه‌اندازی بشنوید.", delay: 140, img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/test-zm8guZwxJHtwWsJ7XO4B0CF7GzlNK8.png" },
+              { n: "۰۴", title: "شروع ویرکا",   desc: "ویرکا فعال می‌شود و از همان لحظه به درخواست‌ها پاسخ می‌دهد.", delay: 200, img: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/deploy-an8fgHSLzniojkcmRyGGIFQUJF9T5J.png" },
             ].map((step) => (
               <BentoCard key={step.n} className="relative overflow-hidden flex flex-col min-h-[320px]" delay={step.delay}>
                 {/* Image at top — mask fades it out strongly before the bottom edge */}
@@ -329,7 +331,7 @@ export default function VirkaPage() {
               </RevealText>
             </div>
             <p className="text-sm text-black/45 leading-relaxed max-w-xs">
-              به نرم‌افزار سفارش‌گیری، پیک، پیامک و حسابداری شما وصل می‌شود. سفارش‌ها مستقیم وارد جریان کاری‌تان می‌شوند.
+              به نرم‌افزار سفارش‌گیری، پیجرها، پیامک و حسابداری شما وصل می‌شود. سفارش‌ها مستقیم وارد جریان کاری‌تان می‌شوند.
             </p>
           </div>
 
@@ -377,7 +379,7 @@ export default function VirkaPage() {
                   <div className="w-2 h-2 rounded-full bg-emerald-500/80 animate-pulse" />
                   <span className="text-xs text-black/40">اتصال زنده</span>
                 </div>
-                <p className="text-sm text-black/45">خروجی هر تماس و سفارش را به‌صورت زنده در محصول خودتان دریافت کنید.</p>
+                <p className="text-sm text-black/45">جزئیات هر سفارش را به‌صورت زنده در محصول داشبورد اختصاصی خودتان مشاهده و مدیریت کنید.</p>
               </div>
             </div>
           </div>
@@ -400,14 +402,14 @@ export default function VirkaPage() {
             {/* Descriptions */}
             <div className="space-y-6">
               <p className="text-sm text-black/45 leading-relaxed">
-                هر تماس ضبط و هر گفتگو قابل‌پیگیری است. ساخته‌شده برای کسب‌وکارهایی که به دقت و اطمینان نیاز دارند — بدون کوچک‌ترین سازش.
+                هر سفارش و هر گفتگو قابل‌پیگیری است. ویرکا برای کسب‌وکارهایی که به دقت و اطمینان نیاز دارند، خلق شده است.
               </p>
 
               <div className="space-y-4">
                 {[
-                  { label: "ضبط کامل مکالمات", desc: "هر تماس برای بازبینی و بهبود کیفیت ذخیره می‌شود" },
+                  { label: "ضبط کامل فعالیت‌ها", desc: "نحوه‌ي پاسخگویی ویرکا، برای بازبینی و بهبود کیفیت، به صورت لحظه‌ای ذخیره می‌شود" },
                   { label: "گزارش دقیق سفارش‌ها", desc: "هر سفارش با جزئیات کامل و قابل‌پیگیری ثبت می‌شود" },
-                  { label: "پایش لحظه‌ای", desc: "وضعیت سرویس و تماس‌ها را همان لحظه ببینید" },
+                  { label: "پایش لحظه‌ای", desc: "وضعیت سرویس‌دهی به هر میز را همان لحظه ببینید" },
                 ].map((item) => (
                   <div key={item.label} className="flex gap-4">
                     <div className="w-1 bg-black/10 rounded-full shrink-0" />
@@ -473,7 +475,7 @@ export default function VirkaPage() {
         <div className="flex border-b border-black/[0.06]" style={{ animation: "marqueeLeft 28s linear infinite" }}>
           {[...Array(3)].map((_, rep) => (
             <div key={rep} className="flex shrink-0">
-              {["پاسخ به تماس", "ثبت سفارش", "رزرو میز", "پاسخ به سوالات", "اعلام قیمت", "معرفی منو", "ثبت آدرس", "پیگیری سفارش", "هماهنگی پیک", "ساعت کاری"].map((cap, i) => (
+              {["پاسخ به سوالات", "ثبت سفارش", "رزرو میز", "دریافت اطلاعات مشتری", "اعلام قیمت", "پیشنهاد نحوه پرداخت", "قابلیت شخصی سازی", "پیگیری وضعیت سفارش", "هماهنگی پیک", "قابلیت یادگیری"].map((cap, i) => (
                 <div key={`${rep}-${i}`} className="flex items-center gap-6 px-10 py-5 border-l border-black/[0.06] shrink-0">
                   <span className="w-1.5 h-1.5 rounded-full bg-black/20 shrink-0" />
                   <span className="text-sm text-black/45 whitespace-nowrap">{cap}</span>
@@ -507,7 +509,7 @@ export default function VirkaPage() {
                 {"همین حالا مشغول\nپاسخگویی، بی‌وقفه."}
               </RevealText>
               <p className="mt-6 text-base text-black/40 leading-relaxed max-w-sm">
-                در همین لحظه، ویرکا در ده‌ها رستوران و کافه در حال پاسخ به تماس و ثبت سفارش است — بدون دخالت انسان.
+                در همین لحظه، ویرکا در چند رستوران و کافه در حال پاسخ به تماس و ثبت سفارش است، بدون دخالت انسان.
               </p>
               <div className="mt-10 flex items-end gap-2">
                 <LiveAgentCounter />
@@ -528,7 +530,7 @@ export default function VirkaPage() {
             <PixelIcon type="pricing" size={40} />
             <div className="mt-4"><Tag>تعرفه‌ها</Tag></div>
             <RevealText className="mt-5 text-4xl md:text-5xl font-light tracking-tight leading-[1.25]">
-              {"متناسب با رشد کسب‌وکارتان بپردازید."}
+              {"متناسب با کسب‌وکارتان بپردازید."}
             </RevealText>
           </div>
 
@@ -538,15 +540,15 @@ export default function VirkaPage() {
                 name: "پایه",
                 price: "رایگان",
                 sub: "برای شروع و آزمایش",
-                features: ["تا ۵۰ تماس در ماه", "۱ خط تلفن", "منوی ساده", "پشتیبانی ایمیلی"],
+                features: ["تا ۵۰ سفارش در ماه", "۱ خط سفارش همزمان", "منوی ساده", "پشتیبانی ایمیلی"],
                 delay: 0,
               },
               {
                 name: "حرفه‌ای",
-                price: "۱٬۹۰۰٬۰۰۰",
+                price: "۱۹٬۹۰۰٬۰۰۰",
                 period: "تومان/ماه",
                 sub: "برای رستوران‌های پرمشغله",
-                features: ["تماس نامحدود", "۳ خط تلفن", "منوی کامل + موجودی", "ثبت سفارش و رزرو", "اتصال به پیک و پیامک", "گزارش‌های پیشرفته"],
+                features: ["سفارش نامحدود", "۹ سفارش همزمان", "منوی کامل و انحصاری", "ثبت سفارش و رزرو", "اتصال به پیامک", "گزارش‌های پیشرفته"],
                 highlight: true,
                 delay: 80,
               },
@@ -624,7 +626,7 @@ export default function VirkaPage() {
             پاسخگویی هوشمند را<br />همین امروز شروع کنید.
           </h2>
           <p className="text-sm text-black/45 leading-relaxed mb-10">
-            به رستوران‌ها و کافه‌هایی بپیوندید که دیگر هیچ تماسی را از دست نمی‌دهند.
+            به رستوران‌ها و کافه‌هایی بپیوندید که آینده را از دست نمی‌دهند.
           </p>
           {!submitted ? (
             <form

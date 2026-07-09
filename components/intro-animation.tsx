@@ -5,7 +5,7 @@ import { useEffect, useState } from "react"
 // The animated splash uses the Latin wordmark. Persian (ویرکا) is a connected
 // script, so revealing it glyph-by-glyph would break the letter joins — the
 // Latin wordmark keeps the exact staggered reveal the design is built around.
-const LETTERS = ["V", "I", "R", "K", "A"]
+const LETTERS = ["A", "K", "R", "I", "V"]
 
 const LETTER_IN_STAGGER  = 90    // ms between each letter appearing
 const LETTER_IN_DUR      = 700   // duration of each letter appear transition
