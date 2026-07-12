@@ -659,7 +659,7 @@ export default function VirkaPage() {
       </section>
 
 
-      {/* ── FOOTER ────────────────────────────────────────────────────────── */}
+{/* ── FOOTER ────────────────────────────────────────────────────────── */}
       <footer className="py-10 px-6 md:px-12 lg:px-20 border-t border-black/[0.06]">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <span className="text-sm font-bold text-black/60">ویرکا</span>
@@ -678,16 +678,34 @@ export default function VirkaPage() {
             ))}
           </div>
 
-          {/* Legal links */}
+          {/* Social + contact icons */}
           <div className="flex items-center gap-6">
-            {[
-              { label: "حریم خصوصی", href: "#" },
-              { label: "قوانین",     href: "#" },
-              { label: "راهنما",     href: "#" },
-              { label: "تماس با ما", href: "#" },
-            ].map(l => (
-              <a key={l.label} href={l.href} className="text-xs text-black/25 hover:text-black/55 transition-colors">{l.label}</a>
-            ))}
+            {/* Instagram */}
+            <a href="https://instagram.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام ویرکا" className="text-black/40 hover:text-black transition-all duration-200 hover:-translate-y-0.5">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            {/* Telegram */}
+            <a href="https://t.me/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="تلگرام ویرکا" className="text-black/40 hover:text-black transition-all duration-200 hover:-translate-y-0.5">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" />
+              </svg>
+            </a>
+            {/* X (Twitter) */}
+            <a href="https://x.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="ایکس (توییتر) ویرکا" className="text-black/40 hover:text-black transition-all duration-200 hover:-translate-y-0.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            {/* Phone */}
+            <a href="tel:+989117778247" aria-label="تماس با ویرکا" className="text-black/40 hover:text-black transition-all duration-200 hover:-translate-y-0.5">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
           </div>
         </div>
         <div className="max-w-6xl mx-auto mt-8 pt-6 border-t border-black/[0.04]">
