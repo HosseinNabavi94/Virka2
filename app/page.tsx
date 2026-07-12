@@ -621,7 +621,7 @@ export default function VirkaPage() {
             background: "linear-gradient(to top, rgb(245,244,240) 0%, rgba(245,244,240,0.92) 18%, rgba(245,244,240,0.55) 35%, transparent 55%)",
           }}
         />
-        <div className="relative z-10 max-w-2xl mx-auto text-center">
+<div className="relative z-10 max-w-2xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-light tracking-tight leading-[1.25] mb-6">
             پاسخگویی هوشمند را<br />همین امروز شروع کنید.
           </h2>
@@ -630,21 +630,54 @@ export default function VirkaPage() {
           </p>
           {!submitted ? (
             <form
-              onSubmit={e => { e.preventDefault(); if (email) setSubmitted(true) }}
-              className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto"
+              onSubmit={e => { e.preventDefault(); setSubmitted(true) }}
+              className="mx-auto max-w-xl text-right"
             >
-              <input
-                type="email"
-                dir="ltr"
-                placeholder="you@email.com"
-                value={email}
-                onChange={e => setEmail(e.target.value)}
-                required
-                className="flex-1 bg-white border border-black/10 rounded-xl px-4 py-3 text-sm text-[#111] text-right placeholder:text-black/25 focus:outline-none focus:border-black/25 transition-colors"
-              />
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input
+                  type="text"
+                  name="fullName"
+                  required
+                  autoComplete="name"
+                  aria-label="نام و نام خانوادگی"
+                  placeholder="نام و نام خانوادگی"
+                  className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-sm text-[#111] text-right placeholder:text-black/25 focus:outline-none focus:border-black/25 transition-colors"
+                />
+                <input
+                  type="tel"
+                  name="phone"
+                  dir="ltr"
+                  inputMode="tel"
+                  required
+                  autoComplete="tel"
+                  aria-label="شماره تماس"
+                  placeholder="شماره تماس"
+                  className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-sm text-[#111] text-right placeholder:text-black/25 focus:outline-none focus:border-black/25 transition-colors"
+                />
+                <input
+                  type="text"
+                  name="business"
+                  required
+                  autoComplete="organization"
+                  aria-label="نام مجموعه"
+                  placeholder="نام مجموعه"
+                  className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-sm text-[#111] text-right placeholder:text-black/25 focus:outline-none focus:border-black/25 transition-colors"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  dir="ltr"
+                  autoComplete="email"
+                  aria-label="ایمیل (اختیاری)"
+                  placeholder="ایمیل (اختیاری)"
+                  value={email}
+                  onChange={e => setEmail(e.target.value)}
+                  className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-sm text-[#111] text-right placeholder:text-black/25 focus:outline-none focus:border-black/25 transition-colors"
+                />
+              </div>
               <button
                 type="submit"
-                className="px-8 py-3 bg-[#111] text-white text-sm rounded-xl hover:bg-[#333] transition-colors font-medium whitespace-nowrap"
+                className="mt-3 w-full px-8 py-3.5 bg-[#111] text-white text-sm rounded-xl hover:bg-[#333] transition-colors font-medium"
               >
                 درخواست دمو
               </button>
