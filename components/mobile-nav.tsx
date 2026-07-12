@@ -47,9 +47,17 @@ export function MobileNav() {
           </div>
 
           <div className="flex items-center gap-2">
-            <button className="text-[13px] px-4 py-2 rounded-xl border border-black/10 text-black/60 hover:text-black hover:border-black/20 hover:bg-black/[0.03] transition-all duration-200 hidden md:block">
-              درخواست دمو
-            </button>
+            <button
+  onClick={() =>
+    document.getElementById("demo")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    })
+  }
+  className="text-[13px] px-4 py-2 rounded-xl border border-black/10 text-black/60 hover:text-black hover:border-black/20 hover:bg-black/[0.03] transition-all duration-200 hidden md:block"
+>
+  درخواست دمو
+</button>
 
             {/* Burger — mobile only */}
             <button
@@ -103,9 +111,18 @@ export function MobileNav() {
               </a>
             ))}
             <div className="mt-1 px-2 pb-1">
-              <button className="w-full text-[13px] px-4 py-2.5 rounded-xl border border-black/10 text-black/60 hover:text-black hover:border-black/20 hover:bg-black/[0.03] transition-all duration-200">
-                درخواست دمو
-              </button>
+             <button
+  onClick={() => {
+    close()
+    document.getElementById("demo")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    })
+  }}
+  className="w-full text-[13px] px-4 py-2.5 rounded-xl border border-black/10 text-black/60 hover:text-black hover:border-black/20 hover:bg-black/[0.03] transition-all duration-200"
+>
+  درخواست دمو
+</button>
             </div>
           </div>
         </div>
