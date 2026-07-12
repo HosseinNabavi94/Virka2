@@ -595,7 +595,10 @@ export default function VirkaPage() {
       </section>
 
       {/* ── CTA ───────────────────────────────────────────────────────────── */}
-      <section className="relative py-32 px-6 md:px-12 lg:px-20 border-t border-black/[0.06] overflow-hidden">
+      <section
+  id="demo"
+  className="relative py-32 px-6 md:px-12 lg:px-20 border-t border-black/[0.06] overflow-hidden"
+>
         {/* Glass panels image — anchored to bottom center */}
         <img
           src="/images/footer.png"
